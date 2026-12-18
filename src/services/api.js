@@ -21,11 +21,9 @@ async function request(url, options = {}) {
 }
 
 // Authentication
-export const login = (password) =>
-  request("/api/auth/login", {
-    method: "POST",
-    body: JSON.stringify({ password }),
-  });
+export const loginWithGoogle = () => {
+  window.location.assign("/api/auth/google/login");
+};
 
 export const getSession = () =>
   request("/api/auth/me");
