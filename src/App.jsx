@@ -8,7 +8,7 @@ import {
 } from 'lucide-react'
 
 import {
-  login,
+  loginWithGoogle,
   getSession,
   logout
 } from './services/api'
@@ -101,8 +101,9 @@ function App() {
   }, [])
 
   // Login
-  const handleLogin = async (e) => {
-    e.preventDefault()
+  const handleLogin = () => {
+  loginWithGoogle()
+  }
 
     setLoginError('')
     setLoggingIn(true)
